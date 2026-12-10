@@ -2,8 +2,8 @@
 Contributors: ankitmaru, siapanchal
 Tags: woocommerce, ai chatbot, price negotiation, make an offer, dynamic pricing
 Requires at least: 5.8
-Tested up to: 7.1
-Stable tag: 0.0.2
+Tested up to: 7.2
+Stable tag: 0.0.3
 Requires PHP: 7.4
 Requires Plugins: woocommerce
 License: GPLv2 or later
@@ -153,6 +153,10 @@ This plugin connects to two external services.
 * [Google terms of service](https://policies.google.com/terms) and [privacy policy](https://policies.google.com/privacy).
 
 == Changelog ==
+
+= 0.0.3 =
+* Changed: tested with WordPress 7.2 and WooCommerce 11.3.
+* Changed: the code now follows the WordPress coding standards. Nothing changes in how the plugin works.
 
 = 0.0.2 =
 * Fixed: when the negotiator agreed a price before a guest had given their email, the discount was never applied after they entered it. It is now applied right away.
