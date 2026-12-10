@@ -156,6 +156,7 @@ This plugin connects to two external services.
 
 = 0.0.3 =
 * Changed: tested with WordPress 7.2 and WooCommerce 11.3.
+* Changed: the code now follows the WordPress coding standards. Nothing changes in how the plugin works.
 
 = 0.0.2 =
 * Fixed: when the negotiator agreed a price before a guest had given their email, the discount was never applied after they entered it. It is now applied right away.
